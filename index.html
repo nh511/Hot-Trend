@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <title>南方政策雷达</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="南方政策雷达首页">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span><strong>南方政策雷达</strong><small>POLICY RADAR · GUANGDONG</small></span>
+        </a>
+        <div class="top-actions">
+          <span class="sync-status"><span class="status-dot"></span>演示数据 · 未接入实时源</span>
+          <button class="icon-button" id="settingsButton" type="button" aria-label="打开提醒设置" title="提醒设置">⚙</button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero-section">
+          <div class="eyebrow"><span class="eyebrow-line"></span>广东省 · 机会观察台</div>
+          <h1>先看清钱往哪流，<br /><em>再决定往哪走。</em></h1>
+          <p class="hero-copy">把政策信号拆成可验证的方向。每一条都标出证据到了哪一步，以及你下一步最省钱的验证方法。</p>
+          <div class="hero-meta">
+            <span><b>12</b>条待观察</span><span class="meta-divider"></span><span>最近更新 <b>今天 09:30</b></span>
+          </div>
+        </section>
+
+        <section class="signal-strip" aria-label="雷达摘要">
+          <div><span class="strip-label">本周信号</span><strong>数字化改造</strong><small>4 条新线索</small></div>
+          <div><span class="strip-label">值得追踪</span><strong>深圳 · 制造业</strong><small>实施信号增强</small></div>
+          <div><span class="strip-label">试错预算</span><strong>¥0–500</strong><small>优先轻验证</small></div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <div><span class="section-kicker">FEED 01</span><h2>今日雷达</h2></div>
+            <button class="text-button" id="refreshButton" type="button"><span aria-hidden="true">↻</span>刷新样例</button>
+          </div>
+          <div class="filter-row" role="toolbar" aria-label="筛选政策机会">
+            <button class="filter-button active" data-filter="all" type="button">全部 <span>6</span></button>
+            <button class="filter-button" data-filter="implementation" type="button">实施中 <span>3</span></button>
+            <button class="filter-button" data-filter="demand" type="button">已有需求 <span>2</span></button>
+            <button class="filter-button" data-filter="high-fit" type="button">适合我 <span>3</span></button>
+          </div>
+          <div class="feed-list" id="feedList"></div>
+          <div class="load-more"><span></span><button type="button" id="loadMoreButton">查看全部 12 条观察</button><span></span></div>
+        </section>
+
+        <section class="method-section">
+          <div class="method-heading"><span class="section-kicker">HOW TO READ</span><h2>先判断阶段，<br />再决定行动。</h2><p>政策不是机会本身。我们把一条线索拆成四个阶段，避免被“风口”两个字带着走。</p></div>
+          <div class="stage-list">
+            <div class="stage-item"><b>01</b><span class="stage-bar signal-bar"></span><div><strong>政策信号</strong><p>规划与目标，适合观察。</p></div></div>
+            <div class="stage-item"><b>02</b><span class="stage-bar implementation-bar"></span><div><strong>实施信号</strong><p>有方案、资金或申报窗口。</p></div></div>
+            <div class="stage-item"><b>03</b><span class="stage-bar demand-bar"></span><div><strong>需求信号</strong><p>出现项目、采购或招聘。</p></div></div>
+            <div class="stage-item"><b>04</b><span class="stage-bar validated-bar"></span><div><strong>市场验证</strong><p>有人愿意试用或付费。</p></div></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer"><span>© 2026 南方政策雷达</span><span>证据优先 · 小步验证</span></footer>
+    </div>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden></div>
+    <aside class="detail-drawer" id="detailDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+      <div class="drawer-top"><span class="section-kicker">OPPORTUNITY CARD</span><button class="close-button" id="closeDrawer" type="button" aria-label="关闭详情">×</button></div>
+      <div id="drawerContent"></div>
+    </aside>
+
+    <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true" aria-labelledby="settingsTitle">
+      <div class="drawer-top"><span class="section-kicker">DELIVERY SETTINGS</span><button class="close-button" id="closeSettings" type="button" aria-label="关闭设置">×</button></div>
+      <h2 id="settingsTitle">手机提醒</h2>
+      <p class="drawer-intro">这是原型中的偏好设置。实际推送渠道将在实时源接入后确定。</p>
+      <label class="setting-row"><span><strong>重要变化即时提醒</strong><small>申报截止、采购与实施信号</small></span><input type="checkbox" checked /><i></i></label>
+      <label class="setting-row"><span><strong>每日摘要</strong><small>每天 09:00 汇总新增方向</small></span><input type="checkbox" checked /><i></i></label>
+      <label class="setting-row"><span><strong>高潜力跨行业</strong><small>不局限于 IT 的机会提醒</small></span><input type="checkbox" checked /><i></i></label>
+      <div class="settings-note"><span>◌</span><p>当前状态：仅本地演示<br />下一阶段：选择实际通知渠道并验证送达。</p></div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
