@@ -1,0 +1,13 @@
+# 2026-12-16 P03 poll simulator checkpoint
+
+- Goal / status: local simulation acceptance complete as a single task. Overall P03 remains REVIEW. No real polling.
+- Git: local `main` and cached `origin/main` at `54f4334d935e6b8453385b0a033591228d4ac804`; no remote access in this close-out. No commit or push.
+- Completed: added `p03/poll-simulator.js`, accepting only `mock-*` source IDs and in-memory responses. It models one cycle per Shanghai calendar day, one shared serial lane across sources, at least 3000ms after actual request completion, capped 15/30/60 minute transient-failure retries, and stop/pause behavior for rate limits, denial, challenge, login, robots, policy, unknown response, and date-boundary cases. `Retry-After` is parsed only as integer seconds or RFC 7231 HTTP-date and can delay but never shorten local backoff. State includes the daily quota, lane, retry deadline and pause reason; JSON recovery validates the checkpoint and fails closed.
+- Close-out: explicit resume attempts and retry history survive snapshot recovery. Authenticated file restore rejects edited payloads or wrong keys, while still validating the underlying simulator state. The temporary-file test does not create any production key or scheduler.
+- Scope intentionally not started: real HTTP requests, timers, scheduler, source enablement, detail downloads, model, phone push, and UI.
+- Contracts consumed: `docs/contracts/source-registry.md`, D005 in `DECISIONS.md`, existing P03 source health and polling policy modules.
+- Verification: `node --test p03/test/*.test.js` (31 passed, 0 failed); `node --check` for `app.js` and the simulator, checkpoint and test modules (0); `git diff --check` (0). No network code path is present in the simulator tests.
+- Failures / repair: initial GitHub refresh timed out; cached `origin/main` remains equal to local `main`. One RFC 7231 weekday-month parser pattern was corrected after the HTTP-date regression test; all 28 tests then passed.
+- Remaining acceptance: source-specific access review, official body/attachment digest evidence, and any future runtime scheduler decision. Current source registry remains `candidate` / `manual_only`; no polling is enabled.
+- Next exact action: stop local simulation work here. Resume the remaining P03 acceptance as one scope only when requested; do not start a real scheduler automatically.
+- Minimum files next session should read: `AGENTS.md`, `PROJECT_STATE.md`, `TASK_STATUS.md`, this checkpoint, `docs/contracts/source-registry.md`, `docs/evidence/p03-source-health.md`, `p03/poll-policy.js`, and `p03/poll-simulator.js`.

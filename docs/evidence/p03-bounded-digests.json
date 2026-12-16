@@ -1,0 +1,99 @@
+{
+  "scope": "Three unique entries from page 1 per public source; not a source-wide baseline",
+  "capturedFrom": "2026-12-16T10:11:56.007Z",
+  "capturedThrough": "2026-12-16T10:12:18.583Z",
+  "sources": [
+    {
+      "sourceId": "gd.iit.funds",
+      "listUrl": "https://gdii.gd.gov.cn/xmzj1033/index.html",
+      "listed": 19,
+      "advertisedPages": 20,
+      "items": [
+        {
+          "id": "gd.iit.funds:4994825",
+          "observedUrl": "https://gdii.gd.gov.cn/xmzj1033/content/post_4994825.html",
+          "publishedAt": "2026-12-16",
+          "bodyChars": 376,
+          "bodySha256": "32b919aaaf656dff02b008719069e907f5861aa598401253e03b2f6048543340",
+          "attachmentDigests": [
+            {
+              "url": "https://gdii.gd.gov.cn/attachment/0/632/632908/4994825.doc",
+              "sha256": "e6ea71c157f45451efa07cd208d18e9cd24f3262ecf767ce80535bdc6fb2b8b7"
+            },
+            {
+              "url": "https://gdii.gd.gov.cn/attachment/0/632/632909/4994825.xls",
+              "sha256": "65f218a6930dd96545136bc4a579582653bb464c88d460d99e56c55d8fd90f1a"
+            }
+          ]
+        },
+        {
+          "id": "gd.iit.funds:4972741",
+          "observedUrl": "https://gdii.gd.gov.cn/xmzj1033/content/post_4972741.html",
+          "publishedAt": "2026-10-29",
+          "bodyChars": 1120,
+          "bodySha256": "8c24138650f51f1b0b45e6048ac9febc0001c1891ff4847250b19897986250e5",
+          "attachmentDigests": [
+            {
+              "url": "https://gdii.gd.gov.cn/attachment/0/628/628641/4972741.xls",
+              "sha256": "2dc8c36ae27b179e731ea87f6755f1fa4bfdd8c682d3cc4d5734164b311541d8"
+            },
+            {
+              "url": "https://gdii.gd.gov.cn/attachment/0/628/628642/4972741.xls",
+              "sha256": "46dcc115f098cd0b307c565d51329b2f4844e0d1b45106e53050394c5d0c5dca"
+            }
+          ]
+        },
+        {
+          "id": "gd.iit.funds:4962769",
+          "observedUrl": "https://gdii.gd.gov.cn/xmzj1033/content/post_4962769.html",
+          "publishedAt": "2026-09-28",
+          "bodyChars": 738,
+          "bodySha256": "bff0a5b5ce9331c77fa5b4f51b643a7c6a0e58c11ca1a2efd90c04aebd90d916",
+          "attachmentDigests": []
+        }
+      ]
+    },
+    {
+      "sourceId": "gd.drc.notices",
+      "listUrl": "https://drc.gd.gov.cn/ywtz/index.html",
+      "listed": 20,
+      "advertisedPages": 20,
+      "items": [
+        {
+          "id": "gd.drc.notices:4992112",
+          "observedUrl": "https://drc.gd.gov.cn/ywtz/content/post_4992112.html",
+          "publishedAt": "2026-12-10",
+          "bodyChars": 7967,
+          "bodySha256": "84f24613aa161b619c8711fe0eb2980e9d6fef5f7db3ca350c7c2ba94d0d2929",
+          "attachmentDigests": []
+        },
+        {
+          "id": "gd.drc.notices:4989915",
+          "observedUrl": "https://drc.gd.gov.cn/ywtz/content/post_4989915.html",
+          "publishedAt": "2026-12-04",
+          "bodyChars": 1351,
+          "bodySha256": "3b8f7f386ef24f3995da555b0d9ac22ee5edbace79afa05618b7543527227177",
+          "attachmentDigests": [
+            {
+              "url": "https://drc.gd.gov.cn/attachment/0/631/631812/4989915.xlsx",
+              "sha256": "11ca4b839de32804fee52dc5dc00523f4702023f77777e019028371fddde3daf"
+            }
+          ]
+        },
+        {
+          "id": "gd.drc.notices:4989045",
+          "observedUrl": "https://drc.gd.gov.cn/ywtz/content/post_4989045.html",
+          "publishedAt": "2026-12-03",
+          "bodyChars": 1893,
+          "bodySha256": "bb5ae4630e7669c1008390bb9b3e80f8887c6e6dda030e755a4a37155e09ca0a",
+          "attachmentDigests": [
+            {
+              "url": "https://drc.gd.gov.cn/attachment/0/631/631658/4989045.pdf",
+              "sha256": "114836fa30bc8500c7bf789f91f19f8a8fc291afbda9859ce84e2674c5373260"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

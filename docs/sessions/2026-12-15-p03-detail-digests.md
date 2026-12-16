@@ -1,0 +1,11 @@
+# 2026-12-15 P03 checkpoint
+
+- Goal / status: P03 REVIEW, manual access policy and detail digest/version handling locally verified; no live semantic baseline.
+- Git: local `main`, cached `origin/main` and live `refs/heads/main` at `54f4334d935e6b8453385b0a033591228d4ac804`. Preserved in-progress P03 worktree changes; no commit or push.
+- Completed: both sources remain `candidate` / `manual_only`; missing robots or terms do not authorize polling. Recorded the user-authorized pending polling policy: one cycle/day, serial requests, at least 3000ms spacing, and an explicit local-only personal-learning User-Agent; the gate rejects current sources, so no polling started. Individual IIT evidence can record an exact verified HTTPS `canonicalCandidate` without overwriting HTTP `observedUrl` or claiming a canonical URL. Added normalized body and attachment byte SHA-256, guarded baseline comparisons, and version/parent references.
+- Out of scope: new live source probes, detail HTML extraction, attachment downloading, automatic scheduling, model, phone push, and UI.
+- Contracts: `docs/contracts/source-registry.md`; historical transport evidence and current offline verification in `docs/evidence/p03-source-health.md`.
+- Verification: `node --test p03/test/*.test.js` (0, 14 passed, Node v24.20.0); `node --check` for `app.js` and P03 modules (0); `git diff --check` (0); offline replay of prior IIT probe records (0, 350 matched with individual evidence, 350 rejected without it).
+- Failures / repair: initial Git fetch failed to connect to GitHub TCP 443; `git ls-remote --heads origin main` retry passed. Initial patch invocation referenced the old Codex executable and wrote nothing; used the installed apply-patch binary. Fixture-only baseline and list-304 tests initially failed under the new detail gate; supplied complete fixtures and explicitly tested that missing evidence preserves the old snapshot.
+- Remaining / next action: separately authorize a bounded manual verification of official detail body extraction and full attachment bytes; then evaluate complete evidence before creating any live digest baseline. Unresolved site rules and absent scheduling approval still preclude polling.
+- Resume from `AGENTS.md`, `PROJECT_STATE.md`, `TASK_STATUS.md`, this checkpoint, the source-registry contract, and P03 evidence.
