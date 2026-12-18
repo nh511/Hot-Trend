@@ -1,0 +1,563 @@
+{
+  "scope": "Three unique entries from page 1 per public source; not a source-wide baseline",
+  "generatedAt": "2026-12-18T00:00:00+08:00",
+  "profile": "p04-bounded-default",
+  "records": [
+    {
+      "id": "gd.iit.funds:4994825",
+      "title": "标题未随 P03 摘要保留",
+      "source": "gd.iit.funds",
+      "publishedAt": "2026-12-16",
+      "url": "https://gdii.gd.gov.cn/xmzj1033/content/post_4994825.html",
+      "sectors": [
+        "主题待核验"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "signal",
+      "evidenceLabel": "政策信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-12-16，详情 URL 为 https://gdii.gd.gov.cn/xmzj1033/content/post_4994825.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 32b919aaaf656dff02b008719069e907f5861aa598401253e03b2f6048543340，附件 digest 数量为 2。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“主题待核验”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "信息核验",
+        "基础数据整理",
+        "文档记录"
+      ],
+      "resources": [
+        "官方详情和附件",
+        "公开资料",
+        "1 位相关从业者"
+      ],
+      "trial": {
+        "time": "1 天 · 1 小时",
+        "cash": "¥0",
+        "steps": [
+          "先重新打开官方详情和附件，核对标题、资格条件、日期与版本。",
+          "只记录缺口，不据此联系客户、报名或投入资金。"
+        ],
+        "stop": "证据不完整时停止判断；正文或附件补不齐，不把缺失内容当作政策支持或需求。"
+      },
+      "fit": "explore",
+      "fitScore": 0,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "signal",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "low",
+      "status": "needs_review",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "insufficient",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "证据不完整，无法确认正文或附件范围。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“主题待核验”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "先补齐或复核官方证据，再决定是否继续。"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "gd.iit.funds:4972741",
+      "title": "广东省工业和信息化厅关于开展2027年专精特新“小巨人”企业奖补资金申报的通知",
+      "source": "gd.iit.funds",
+      "publishedAt": "2026-10-29",
+      "url": "https://gdii.gd.gov.cn/xmzj1033/content/post_4972741.html",
+      "sectors": [
+        "申报与项目服务",
+        "中小企业服务"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "implementation",
+      "evidenceLabel": "实施信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-10-29，详情 URL 为 https://gdii.gd.gov.cn/xmzj1033/content/post_4972741.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 8c24138650f51f1b0b45e6048ac9febc0001c1891ff4847250b19897986250e5，附件 digest 数量为 2。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "列表条目标题明确包含 2027 年专精特新“小巨人”企业奖补资金申报。",
+          "kind": "source_fact",
+          "evidenceRefs": [
+            "p03/fixtures/iit-page-1.html"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“申报与项目服务、中小企业服务”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "Excel",
+        "数据整理",
+        "文档表达"
+      ],
+      "resources": [
+        "官方申报材料",
+        "1 家符合条件的企业联系人",
+        "公开政策文本"
+      ],
+      "trial": {
+        "time": "3 天 · 3 小时",
+        "cash": "¥0–200",
+        "steps": [
+          "用官方详情确认“广东省工业和信息化厅关于开展2027年专精特新“小巨人”企业奖补资金申报的通知”的适用对象、时间窗口和所需材料。",
+          "找 1 位申报与项目服务从业者核对一个真实流程或资格问题。",
+          "用公开资料做一页清单、数据整理或文档样例，不提交真实申请。"
+        ],
+        "stop": "找不到符合条件的联系人、真实需求或可复核的官方窗口，就停止投入。"
+      },
+      "fit": "explore",
+      "fitScore": 41,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "implementation",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "high",
+      "status": "bounded_verified",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "complete",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "仅确认 P03 3+3 边界内的 digest，不代表来源全量或持续更新。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“申报与项目服务、中小企业服务”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "只做低成本资格与需求核验，不报名、不投入资金，不把政策信号当作收益保证。"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "gd.iit.funds:4962769",
+      "title": "关于开展2026年高端医疗装备推广应用项目申报工作的通知",
+      "source": "gd.iit.funds",
+      "publishedAt": "2026-09-28",
+      "url": "https://gdii.gd.gov.cn/xmzj1033/content/post_4962769.html",
+      "sectors": [
+        "申报与项目服务",
+        "高端装备与医疗器械"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "implementation",
+      "evidenceLabel": "实施信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-09-28，详情 URL 为 https://gdii.gd.gov.cn/xmzj1033/content/post_4962769.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 bff0a5b5ce9331c77fa5b4f51b643a7c6a0e58c11ca1a2efd90c04aebd90d916，附件 digest 数量为 0。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "列表条目标题明确包含 2026 年高端医疗装备推广应用项目申报。",
+          "kind": "source_fact",
+          "evidenceRefs": [
+            "p03/fixtures/iit-page-1.html"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“申报与项目服务、高端装备与医疗器械”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "数据整理",
+        "需求访谈",
+        "文档表达"
+      ],
+      "resources": [
+        "医疗装备行业联系人",
+        "官方项目要求",
+        "公开资料"
+      ],
+      "trial": {
+        "time": "3 天 · 3 小时",
+        "cash": "¥0–200",
+        "steps": [
+          "用官方详情确认“关于开展2026年高端医疗装备推广应用项目申报工作的通知”的适用对象、时间窗口和所需材料。",
+          "找 1 位申报与项目服务从业者核对一个真实流程或资格问题。",
+          "用公开资料做一页清单、数据整理或文档样例，不提交真实申请。"
+        ],
+        "stop": "找不到符合条件的联系人、真实需求或可复核的官方窗口，就停止投入。"
+      },
+      "fit": "explore",
+      "fitScore": 41,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "implementation",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "high",
+      "status": "bounded_verified",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "complete",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "仅确认 P03 3+3 边界内的 digest，不代表来源全量或持续更新。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“申报与项目服务、高端装备与医疗器械”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "只做低成本资格与需求核验，不报名、不投入资金，不把政策信号当作收益保证。"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "gd.drc.notices:4992112",
+      "title": "广东省发展改革委 广东省能源局关于印发《广东省能源发展“十五五”规划》的通知",
+      "source": "gd.drc.notices",
+      "publishedAt": "2026-12-10",
+      "url": "https://drc.gd.gov.cn/ywtz/content/post_4992112.html",
+      "sectors": [
+        "规划与公共投资",
+        "能源与绿色产业"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "signal",
+      "evidenceLabel": "政策信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-12-10，详情 URL 为 https://drc.gd.gov.cn/ywtz/content/post_4992112.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 84f24613aa161b619c8711fe0eb2980e9d6fef5f7db3ca350c7c2ba94d0d2929，附件 digest 数量为 0。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "官方业务通知标题明确为《广东省能源发展“十五五”规划》的印发通知。",
+          "kind": "source_fact",
+          "evidenceRefs": [
+            "docs/evidence/source-inventory.md#L180"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“规划与公共投资、能源与绿色产业”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "信息核验",
+        "数据整理",
+        "文档表达"
+      ],
+      "resources": [
+        "规划原文",
+        "能源行业公开资料",
+        "1 位能源行业联系人"
+      ],
+      "trial": {
+        "time": "3 天 · 3 小时",
+        "cash": "¥0–200",
+        "steps": [
+          "用官方详情确认“广东省发展改革委 广东省能源局关于印发《广东省能源发展“十五五”规划》的通知”的适用对象、时间窗口和所需材料。",
+          "找 1 位规划与公共投资从业者核对一个真实流程或资格问题。",
+          "用公开资料做一页清单、数据整理或文档样例，不提交真实申请。"
+        ],
+        "stop": "找不到符合条件的联系人、真实需求或可复核的官方窗口，就停止投入。"
+      },
+      "fit": "explore",
+      "fitScore": 25,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "signal",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "high",
+      "status": "bounded_verified",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "complete",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "仅确认 P03 3+3 边界内的 digest，不代表来源全量或持续更新。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“规划与公共投资、能源与绿色产业”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "只做低成本资格与需求核验，不报名、不投入资金，不把政策信号当作收益保证。"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "gd.drc.notices:4989915",
+      "title": "关于组织开展第二批存量地面集中式光伏电站竞争性配置工作的通知",
+      "source": "gd.drc.notices",
+      "publishedAt": "2026-12-04",
+      "url": "https://drc.gd.gov.cn/ywtz/content/post_4989915.html",
+      "sectors": [
+        "申报与项目服务",
+        "能源与绿色产业"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "implementation",
+      "evidenceLabel": "实施信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-12-04，详情 URL 为 https://drc.gd.gov.cn/ywtz/content/post_4989915.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 3b8f7f386ef24f3995da555b0d9ac22ee5edbace79afa05618b7543527227177，附件 digest 数量为 1。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "列表条目标题明确为第二批存量地面集中式光伏电站竞争性配置工作通知。",
+          "kind": "source_fact",
+          "evidenceRefs": [
+            "p03/fixtures/drc-page-2.html"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“申报与项目服务、能源与绿色产业”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "数据整理",
+        "需求访谈",
+        "文档表达"
+      ],
+      "resources": [
+        "光伏行业联系人",
+        "官方配置要求",
+        "公开项目资料"
+      ],
+      "trial": {
+        "time": "3 天 · 3 小时",
+        "cash": "¥0–200",
+        "steps": [
+          "用官方详情确认“关于组织开展第二批存量地面集中式光伏电站竞争性配置工作的通知”的适用对象、时间窗口和所需材料。",
+          "找 1 位申报与项目服务从业者核对一个真实流程或资格问题。",
+          "用公开资料做一页清单、数据整理或文档样例，不提交真实申请。"
+        ],
+        "stop": "找不到符合条件的联系人、真实需求或可复核的官方窗口，就停止投入。"
+      },
+      "fit": "explore",
+      "fitScore": 41,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "implementation",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "high",
+      "status": "bounded_verified",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "complete",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "仅确认 P03 3+3 边界内的 digest，不代表来源全量或持续更新。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“申报与项目服务、能源与绿色产业”，并把证据阶段暂定为“implementation”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "只做低成本资格与需求核验，不报名、不投入资金，不把政策信号当作收益保证。"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "gd.drc.notices:4989045",
+      "title": "标题未随 P03 摘要保留",
+      "source": "gd.drc.notices",
+      "publishedAt": "2026-12-03",
+      "url": "https://drc.gd.gov.cn/ywtz/content/post_4989045.html",
+      "sectors": [
+        "主题待核验"
+      ],
+      "regions": [
+        "广东"
+      ],
+      "projects": [],
+      "evidenceStage": "signal",
+      "evidenceLabel": "政策信号",
+      "sourceFacts": [
+        {
+          "text": "官方条目发布时间为 2026-12-03，详情 URL 为 https://drc.gd.gov.cn/ywtz/content/post_4989045.html。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "text": "P03 已记录正文 SHA-256 bb5ae4630e7669c1008390bb9b3e80f8887c6e6dda030e755a4a37155e09ca0a，附件 digest 数量为 1。",
+          "kind": "source_fact",
+          "basis": "metadata",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        }
+      ],
+      "inference": "系统根据标题关键词将其归入“主题待核验”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。",
+      "skills": [
+        "信息核验",
+        "基础数据整理",
+        "文档记录"
+      ],
+      "resources": [
+        "官方详情和附件",
+        "公开资料",
+        "1 位相关从业者"
+      ],
+      "trial": {
+        "time": "1 天 · 1 小时",
+        "cash": "¥0",
+        "steps": [
+          "先重新打开官方详情和附件，核对标题、资格条件、日期与版本。",
+          "只记录缺口，不据此联系客户、报名或投入资金。"
+        ],
+        "stop": "证据不完整时停止判断；正文或附件补不齐，不把缺失内容当作政策支持或需求。"
+      },
+      "fit": "explore",
+      "fitScore": 0,
+      "fitBasis": {
+        "skillMatches": [],
+        "evidenceStage": "signal",
+        "profile": "p04-bounded-default"
+      },
+      "priority": "normal",
+      "confidence": "low",
+      "status": "needs_review",
+      "sourceStatus": "bounded_verified",
+      "evidenceStatus": "insufficient",
+      "digestStatus": "complete",
+      "versionStatus": "unchanged_or_new",
+      "content": [
+        {
+          "kind": "source_fact",
+          "text": "证据不完整，无法确认正文或附件范围。",
+          "evidenceRefs": [
+            "docs/evidence/p03-bounded-digests.json"
+          ]
+        },
+        {
+          "kind": "system_inference",
+          "text": "系统根据标题关键词将其归入“主题待核验”，并把证据阶段暂定为“signal”；这不是来源原文，也不是收益判断。"
+        },
+        {
+          "kind": "user_action",
+          "text": "先补齐或复核官方证据，再决定是否继续。"
+        }
+      ],
+      "demo": true
+    }
+  ],
+  "warnings": [
+    "P04 使用 P03 3+3 bounded digest；不是来源全量基线。",
+    "政策信号不等于需求、市场验证或收益保证。"
+  ]
+}

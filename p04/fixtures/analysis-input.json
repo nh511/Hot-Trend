@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gd.iit.funds:4994825",
+    "title": "标题未随 P03 摘要保留",
+    "sourceFacts": [],
+    "skills": ["信息核验", "基础数据整理", "文档记录"],
+    "resources": ["官方详情和附件", "公开资料", "1 位相关从业者"]
+  },
+  {
+    "id": "gd.iit.funds:4972741",
+    "title": "广东省工业和信息化厅关于开展2027年专精特新“小巨人”企业奖补资金申报的通知",
+    "evidenceStage": "implementation",
+    "sourceFacts": [
+      {"text": "列表条目标题明确包含 2027 年专精特新“小巨人”企业奖补资金申报。", "kind": "source_fact", "evidenceRefs": ["p03 fixture: iit-page-1.html"]}
+    ],
+    "skills": ["Excel", "数据整理", "文档表达"],
+    "resources": ["官方申报材料", "1 家符合条件的企业联系人", "公开政策文本"]
+  },
+  {
+    "id": "gd.iit.funds:4962769",
+    "title": "关于开展2026年高端医疗装备推广应用项目申报工作的通知",
+    "evidenceStage": "implementation",
+    "sourceFacts": [
+      {"text": "列表条目标题明确包含 2026 年高端医疗装备推广应用项目申报。", "kind": "source_fact", "evidenceRefs": ["p03 fixture: iit-page-1.html"]}
+    ],
+    "skills": ["数据整理", "需求访谈", "文档表达"],
+    "resources": ["医疗装备行业联系人", "官方项目要求", "公开资料"]
+  },
+  {
+    "id": "gd.drc.notices:4992112",
+    "title": "广东省发展改革委 广东省能源局关于印发《广东省能源发展“十五五”规划》的通知",
+    "evidenceStage": "signal",
+    "sourceFacts": [
+      {"text": "官方业务通知标题明确为《广东省能源发展“十五五”规划》的印发通知。", "kind": "source_fact", "evidenceRefs": ["docs/evidence/source-inventory.md:180"]}
+    ],
+    "skills": ["信息核验", "数据整理", "文档表达"],
+    "resources": ["规划原文", "能源行业公开资料", "1 位能源行业联系人"]
+  },
+  {
+    "id": "gd.drc.notices:4989915",
+    "title": "关于组织开展第二批存量地面集中式光伏电站竞争性配置工作的通知",
+    "evidenceStage": "implementation",
+    "sourceFacts": [
+      {"text": "列表条目标题明确为第二批存量地面集中式光伏电站竞争性配置工作通知。", "kind": "source_fact", "evidenceRefs": ["p03 fixture: drc-page-2.html"]}
+    ],
+    "skills": ["数据整理", "需求访谈", "文档表达"],
+    "resources": ["光伏行业联系人", "官方配置要求", "公开项目资料"]
+  },
+  {
+    "id": "gd.drc.notices:4989045",
+    "title": "标题未随 P03 摘要保留",
+    "sourceFacts": [],
+    "skills": ["信息核验", "基础数据整理", "文档记录"],
+    "resources": ["官方详情和附件", "公开资料", "1 位相关从业者"]
+  }
+]
